@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "restoration_ticket": "PRACTICUM-4319",
+  "source_repository": "Yandex-Practicum/go-autotests",
+  "source_release_tag": "v0.9.16",
+  "source_release_id": 105208913,
+  "assets": [
+    {
+      "name": "random",
+      "size": 2902266,
+      "sha256": "sha256:7ff00065f4486fb2b69b90a21e16b56726ca65dbef390469da2f62239a1328b7",
+      "source_asset_id": 110283319,
+      "source_api_url": "https://api.github.com/repos/Yandex-Practicum/go-autotests/releases/assets/110283319",
+      "source_browser_url": "https://github.com/Yandex-Practicum/go-autotests/releases/download/v0.9.16/random",
+      "source_official_digest": null,
+      "digest_note": "SHA-256 computed locally; GitHub API supplied no official digest.",
+      "file_format": "ELF64 little-endian x86-64",
+      "file_mode": "0644"
+    },
+    {
+      "name": "shortenertest",
+      "size": 20255853,
+      "sha256": "sha256:0aba53f71b783a1a52af3c19067565e4bdf66d1eeef66332c045d6f42f642583",
+      "source_asset_id": 110283331,
+      "source_api_url": "https://api.github.com/repos/Yandex-Practicum/go-autotests/releases/assets/110283331",
+      "source_browser_url": "https://github.com/Yandex-Practicum/go-autotests/releases/download/v0.9.16/shortenertest",
+      "source_official_digest": null,
+      "digest_note": "SHA-256 computed locally; GitHub API supplied no official digest.",
+      "file_format": "ELF64 little-endian x86-64",
+      "file_mode": "0644"
+    }
+  ],
+  "binaries_executed": false
+}
