@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "restoration_ticket": "PRACTICUM-4319",
+  "source_repository": "Yandex-Practicum/go-autotests",
+  "source_release_tag": "v0.10.9",
+  "source_release_id": 156046873,
+  "assets": [
+    {
+      "name": "statictest",
+      "size": 14102589,
+      "sha256": "sha256:7c76412b3ea8e4a4d587412a49857779ea3257432d24cc9af3ba3fd1ef75ebbb",
+      "source_asset_id": 168275503,
+      "source_api_url": "https://api.github.com/repos/Yandex-Practicum/go-autotests/releases/assets/168275503",
+      "source_browser_url": "https://github.com/Yandex-Practicum/go-autotests/releases/download/v0.10.9/statictest",
+      "source_official_digest": null,
+      "digest_note": "SHA-256 computed locally; GitHub API supplied no official digest.",
+      "file_format": "ELF64 little-endian x86-64",
+      "file_mode": "0644"
+    }
+  ],
+  "binaries_executed": false
+}
